@@ -1,0 +1,32 @@
+:root {
+  font-family: Arial, sans-serif;
+  color: #1f2937;
+  background: #eef2ff;
+}
+
+body {
+  margin: 0;
+}
+
+.container {
+  max-width: 760px;
+  margin: 48px auto;
+  padding: 32px;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 10px 30px rgba(30, 64, 175, 0.12);
+}
+
+h1 {
+  color: #1e40af;
+}
+
+.student {
+  padding: 16px;
+  border-left: 4px solid #2563eb;
+  background: #eff6ff;
+}
+
+code {
+  color: #be123c;
+}
