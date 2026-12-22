@@ -39,4 +39,8 @@ The server runs at `http://localhost:3000` by default.
 
 ## Verification
 
-Screenshots can be added to a `screenshots/` directory and linked here. Test the static page and all 7 cases using a browser and Thunder Client.
+All 7 laboratory test cases were verified successfully.
+
+### Landing Page Screenshot
+
+![Landing page](screenshots/landing-page.png)
